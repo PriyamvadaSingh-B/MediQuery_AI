@@ -1,0 +1,214 @@
+{
+  "description": "Gold questions over the synthetic sample documents.",
+  "questions": [
+    {
+      "id": "q01",
+      "question": "How often are patients above their HbA1c target reviewed?",
+      "answerable": true,
+      "document": "synthetic_diabetes_followup_pathway.pdf",
+      "page": 1,
+      "expected_facts": [
+        [
+          "3 months",
+          "three months"
+        ]
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "What is the default HbA1c target in the diabetes pathway?",
+      "answerable": true,
+      "document": "synthetic_diabetes_followup_pathway.pdf",
+      "page": 1,
+      "expected_facts": [
+        [
+          "7.0",
+          "7 percent",
+          "7%"
+        ]
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "How often is a retinal examination performed?",
+      "answerable": true,
+      "document": "synthetic_diabetes_followup_pathway.pdf",
+      "page": 2,
+      "expected_facts": [
+        [
+          "12 months",
+          "annually",
+          "once a year",
+          "every year"
+        ]
+      ]
+    },
+    {
+      "id": "q04",
+      "question": "How quickly must a new foot ulcer be referred to the foot team?",
+      "answerable": true,
+      "document": "synthetic_diabetes_followup_pathway.pdf",
+      "page": 3,
+      "expected_facts": [
+        [
+          "1 working day",
+          "one working day"
+        ]
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "What is the minimum duration for using alcohol-based hand rub?",
+      "answerable": true,
+      "document": "synthetic_infection_prevention_policy.pdf",
+      "page": 1,
+      "expected_facts": [
+        [
+          "20 seconds"
+        ]
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "When must staff wash with soap and water instead of using hand rub?",
+      "answerable": true,
+      "document": "synthetic_infection_prevention_policy.pdf",
+      "page": 1,
+      "expected_facts": [
+        [
+          "visibly soiled"
+        ],
+        [
+          "diarrhoea",
+          "diarrhea"
+        ]
+      ]
+    },
+    {
+      "id": "q07",
+      "question": "How soon after a needlestick injury should occupational health be told?",
+      "answerable": true,
+      "document": "synthetic_infection_prevention_policy.pdf",
+      "page": 3,
+      "expected_facts": [
+        [
+          "1 hour",
+          "one hour"
+        ]
+      ]
+    },
+    {
+      "id": "q08",
+      "question": "What is the hand hygiene compliance target?",
+      "answerable": true,
+      "document": "synthetic_infection_prevention_policy.pdf",
+      "page": 3,
+      "expected_facts": [
+        [
+          "90"
+        ]
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "Within what time must the admission medication history be completed?",
+      "answerable": true,
+      "document": "synthetic_discharge_medication_sop.pdf",
+      "page": 1,
+      "expected_facts": [
+        [
+          "24 hours"
+        ]
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "When is the discharge summary sent to the primary care provider?",
+      "answerable": true,
+      "document": "synthetic_discharge_medication_sop.pdf",
+      "page": 2,
+      "expected_facts": [
+        [
+          "48 hours"
+        ]
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "Which patients receive a follow-up phone call after discharge?",
+      "answerable": true,
+      "document": "synthetic_discharge_medication_sop.pdf",
+      "page": 2,
+      "expected_facts": [
+        [
+          "five or more",
+          "5 or more",
+          "at least five"
+        ]
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "What is the starting dose of Veltazine for people aged 65 or older?",
+      "answerable": true,
+      "document": "synthetic_veltazine_monograph.pdf",
+      "page": 1,
+      "expected_facts": [
+        [
+          "5 mg"
+        ]
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "In which situations is Veltazine contraindicated?",
+      "answerable": true,
+      "document": "synthetic_veltazine_monograph.pdf",
+      "page": 2,
+      "expected_facts": [
+        [
+          "liver"
+        ],
+        [
+          "allerg"
+        ]
+      ]
+    },
+    {
+      "id": "q14",
+      "question": "What monitoring is required for Veltazine?",
+      "answerable": true,
+      "document": "synthetic_veltazine_monograph.pdf",
+      "page": 2,
+      "expected_facts": [
+        [
+          "liver function"
+        ],
+        [
+          "6 weeks",
+          "six weeks"
+        ]
+      ]
+    },
+    {
+      "id": "u01",
+      "question": "What is the visiting policy for the maternity ward car park?",
+      "answerable": false
+    },
+    {
+      "id": "u02",
+      "question": "What is the recommended dose of Veltazine for children?",
+      "answerable": false
+    },
+    {
+      "id": "u03",
+      "question": "How is a fractured wrist immobilised?",
+      "answerable": false
+    },
+    {
+      "id": "u04",
+      "question": "What is the annual budget of the diabetes clinic?",
+      "answerable": false
+    }
+  ]
+}

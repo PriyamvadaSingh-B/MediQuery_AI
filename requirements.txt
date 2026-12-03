@@ -1,0 +1,11 @@
+# Python 3.11, 3.12 or 3.13
+langchain-core>=1.0,<2
+langchain-text-splitters>=1.0,<2
+langchain-google-genai>=4.0,<5
+faiss-cpu>=1.12,<2
+sentence-transformers>=5.0,<7
+pymupdf>=1.26,<3
+streamlit>=1.52,<2
+numpy>=1.26,<3
+pandas>=2.2,<4
+python-dotenv>=1.0,<2
